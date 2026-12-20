@@ -1,0 +1,7 @@
+/target
+# 実行時に exe の隣へ作られるファイル
+a2sync_settings.json
+a2sync.log
+backup/
+# VocalShifter ライブラリは同梱しない
+vslib*.dll

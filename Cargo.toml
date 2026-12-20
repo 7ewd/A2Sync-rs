@@ -1,0 +1,55 @@
+[package]
+name = "a2sync"
+version = "1.0.0"
+edition = "2021"
+description = "A.I.VOICE2 Editor に歌ってもらうための補助ツール (A2Sync の Rust 再実装)"
+authors = ["7ewd"]
+repository = "https://github.com/7ewd"
+
+[[bin]]
+name = "a2sync"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+roxmltree = "0.20"
+encoding_rs = "0.8"
+hound = "3.5"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+eframe = "0.31"
+egui = "0.31"
+rfd = "0.15"
+egui_extras = "0.31"
+serde_yaml = "0.9"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+symphonia = { version = "0.5", features = ["mp3", "aac", "isomp4", "aiff"] }
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.58", features = [
+    "Win32_Foundation",
+    "Win32_UI_Accessibility",
+    "Win32_System_Com",
+    "Win32_System_Variant",
+    "Win32_System_Ole",
+    "Win32_System_Threading",
+    "Win32_System_Console",
+    "Win32_System_SystemInformation",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_HiDpi",
+    "Win32_UI_Shell",
+    "Win32_System_Registry",
+    "Win32_Storage_FileSystem",
+    "Win32_Security",
+    "Win32_System_LibraryLoader",
+] }
+
+[build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
