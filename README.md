@@ -19,12 +19,6 @@
 | MIDI（標準 / VOCALOID 形式） | `.mid` |
 | UtaFormatix | `.ufdata` |
 
-## 動作環境
-
-- Windows 10 / 11 (64bit)
-- A.I.VOICE2 Editor 2.15 系（2.15.1 で動作確認）
-- エディタの表示言語は日本語（実行中は自動で日本語に切り替え、終了後に戻します）
-
 ## ビルド
 
 ```powershell
