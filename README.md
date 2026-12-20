@@ -1,6 +1,6 @@
 # A2Sync (Rust 版) 1.0.0
 
-<img src="assets/icon.png" width="85" align="right">
+<img src="assets/icon.png" width="65" align="right">
 
 バイブコーディング✅
 
