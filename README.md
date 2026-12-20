@@ -34,6 +34,6 @@ cargo build --release
 
 ## 謝辞
 
-- 元の [A2Sync](https://www.nicovideo.jp/watch/sm43343620)（制作：アウクシ）
-- VocalShifter ライブラリ vslib（あっきー）
-- 対応形式の仕様は [UtaFormatix3](https://github.com/sdercolin/utaformatix3) を参考にしました
+- [A2Sync](https://www.nicovideo.jp/watch/sm43343620)
+- [VocalShifter](https://ackiesound.ifdef.jp/)
+- [UtaFormatix3](https://github.com/sdercolin/utaformatix3)
