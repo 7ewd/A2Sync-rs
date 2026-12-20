@@ -6,7 +6,6 @@
 
 ## 対応ファイル
 
-[UtaFormatix3](https://github.com/sdercolin/utaformatix3) が読み込める形式のうち、DV と TSSLN 以外に対応しています。
 
 | ソフト | 拡張子 |
 |---|---|
